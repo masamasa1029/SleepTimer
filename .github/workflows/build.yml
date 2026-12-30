@@ -1,0 +1,23 @@
+name: Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build SleepTimer.exe
+        shell: cmd
+        run: build.bat
+
+      - name: Upload SleepTimer.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: SleepTimer
+          path: SleepTimer.exe

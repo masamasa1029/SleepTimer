@@ -3,6 +3,14 @@
 画面付きスリープタイマーです。C# + Windows Forms (.NET Framework 4.x) の単一exeで、
 追加のランタイムやインストールは不要です。
 
+![SleepTimerの画面](docs/screenshot.png)
+
+## ダウンロード
+
+[Releases](https://github.com/masamasa1029/SleepTimer/releases) から
+`SleepTimer.exe` をダウンロードして、そのまま実行できます。
+Windows 10 / 11 標準の .NET Framework 4.x で動作します。
+
 ## 使い方
 
 | コマンド | 動作 |
@@ -30,3 +38,8 @@ build.bat
 
 `SleepTimer.exe` が生成されます。ソースはC# 5の範囲で書いてあるため、
 .NET Framework付属のcsc.exeでそのままコンパイルできます。
+GitHub Actionsの手動実行 (Run workflow) でもビルドできます。
+
+## ライセンス
+
+[MIT License](LICENSE)
